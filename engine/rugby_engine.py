@@ -2309,6 +2309,41 @@ def build_confirmed_lineups(matches: list[dict], teams_dir: list[dict]) -> list[
     out.sort(key=lambda x: (0 if x["isArgentina"] else 1, -(x["ts"] or 0)))
     return out
 
+def preserve_enriched_media_and_kits(payload: dict, prev_json_path: str) -> None:
+    if not os.path.exists(prev_json_path):
+        return
+    try:
+        with open(prev_json_path, "r", encoding="utf-8") as f:
+            prev = json.load(f)
+    except Exception:
+        return
+    prev_teams = {norm_key(t.get("name", "")): t for t in (prev.get("teamsDirectory") or []) if t.get("name")}
+    prev_matches = {m.get("id"): m for m in (prev.get("matches") or []) if m.get("id")}
+    for t in (payload.get("teamsDirectory") or []):
+        pt = prev_teams.get(norm_key(t.get("name", "")))
+        if not pt:
+            continue
+        for kfield in ("homeKit", "awayKit", "kit"):
+            if not t.get(kfield) and pt.get(kfield):
+                t[kfield] = pt[kfield]
+        prev_players = {norm_key(pl.get("name", "")): pl for pl in (pt.get("roster") or []) if pl.get("name")}
+        for pl in (t.get("roster") or []):
+            ppl = prev_players.get(norm_key(pl.get("name", "")))
+            if not ppl:
+                continue
+            for pfield in ("photoUrl", "nationality", "nationalityFlagUrl", "height", "weight", "caps", "tries", "points", "tackles"):
+                if not pl.get(pfield) and ppl.get(pfield):
+                    pl[pfield] = ppl[pfield]
+    for m in (payload.get("matches") or []):
+        pm = prev_matches.get(m.get("id"))
+        if not pm:
+            continue
+        for mfield in ("homeKit", "awayKit", "referee", "weather"):
+            if not m.get(mfield) and pm.get(mfield):
+                m[mfield] = pm[mfield]
+        if not m.get("officials") and pm.get("officials"):
+            m["officials"] = pm["officials"]
+
 def main() -> None:
     now_utc = dt.datetime.now(UTC_TZ)
     conn = init_db()
