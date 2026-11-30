@@ -1,9 +1,13 @@
-name: Build Rugby Pro Android APK & iOS IPA
+name: Build Rugby Pro Android APK, iOS IPA & Web Bundle
 
 on:
   push:
     branches: [ main ]
     paths:
+      - 'index.html'
+      - 'app.js'
+      - 'manifest.json'
+      - 'sw.js'
       - 'android/**'
       - 'ios/**'
       - 'brand-kit/**'
@@ -81,7 +85,15 @@ jobs:
       - name: Build Unsigned iOS App Bundle
         working-directory: ios
         run: |
-          xcodebuild -project RugbyProMax.xcodeproj             -scheme RugbyProMax             -sdk iphoneos             -configuration Release             CODE_SIGNING_ALLOWED=NO             CODE_SIGNING_REQUIRED=NO             CODE_SIGNING_IDENTITY=""             build             SYMROOT="$PWD/build"
+          xcodebuild -project RugbyProMax.xcodeproj \
+            -scheme RugbyProMax \
+            -sdk iphoneos \
+            -configuration Release \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_IDENTITY="" \
+            build \
+            SYMROOT="$PWD/build"
 
       - name: Package iOS IPA & Xcode/BrandKit Bundle
         run: |
@@ -98,8 +110,47 @@ jobs:
             Rugby-Pro-Max-iOS.ipa
             Rugby-Pro-Max-iOS-BrandKit.zip
 
+  build-web:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package Standalone Offline + Live Web Bundle (v4.0.5)
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+
+          pkg = Path('Rugby-Pro-Max-Web')
+          pkg.mkdir(parents=True, exist_ok=True)
+          for fname in ['index.html', 'app.js', 'manifest.json', 'sw.js', 'rugby_engine_output.json']:
+              shutil.copy2(fname, pkg / fname)
+          shutil.copytree('assets', pkg / 'assets', dirs_exist_ok=True)
+          shutil.copytree('icons', pkg / 'icons', dirs_exist_ok=True)
+          (pkg / 'data').mkdir(exist_ok=True)
+          shutil.copy2('data/rugby_engine_output.json', pkg / 'data' / 'rugby_engine_output.json')
+
+          raw_json = Path('data/rugby_engine_output.json').read_text(encoding='utf-8')
+          (pkg / 'data' / 'rugby_offline_seed.js').write_text(
+              'window.__RUGBY_OFFLINE_SEED__ = ' + raw_json + ';\n',
+              encoding='utf-8'
+          )
+          (pkg / 'Abrir-Rugby-Pro-Max-4.0.html').write_text(
+              '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=./index.html?v=4.0.5"><title>Rugby Pro Max 4.0.5</title></head><body style="background:#0B0F14;color:#F4F7FA;font-family:sans-serif;padding:24px"><p>Abriendo <a href="./index.html?v=4.0.5" style="color:#00C853">Rugby Pro Max 4.0.5</a>...</p></body></html>\n',
+              encoding='utf-8'
+          )
+          PY
+          zip -qry Rugby-Pro-Max-Web.zip Rugby-Pro-Max-Web
+
+      - name: Upload Web Bundle Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Rugby-Pro-Max-Web
+          path: Rugby-Pro-Max-Web.zip
+
   publish-release:
-    needs: [build-apk, build-ios]
+    needs: [build-apk, build-ios, build-web]
     runs-on: ubuntu-latest
     steps:
       - name: Download Android Artifact
@@ -112,16 +163,23 @@ jobs:
         with:
           name: Rugby-Pro-Max-iOS
 
-      - name: Publish APK, iOS IPA & BrandKit to GitHub Release
+      - name: Download Web Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: Rugby-Pro-Max-Web
+
+      - name: Publish APK, iOS IPA, Web Bundle & BrandKit to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v4.0-rugby-pro-max
-          name: Rugby Pro Max (Android APK + iOS IPA)
+          name: Rugby Pro Max 4.0.5 (Android APK + iOS IPA + Web)
           body: |
-            - **Android APK (`Rugby-Pro-Max.apk`)**: Release firmada con optimización R8, caché local segura (sin límite 2MB de SQLite), fuentes estáticas compatibles con Android 8–16, partidos en vivo al segundo, camisetas, clima y árbitros.
-            - **iPhone / iOS IPA (`Rugby-Pro-Max-iOS.ipa`)**: App nativa SwiftUI + WebKit con ícono oficial y splash cinematográfica (instalar vía AltStore / Sideloadly / Xcode), **o instalación directa en 2 toques desde Safari** en `https://porotoo017.github.io/rugby-intelligence-engine/` (Compartir → Agregar a pantalla de inicio).
+            - **Android APK (`Rugby-Pro-Max.apk`)**: v4.0.5-Pro firmada con optimización R8, partidos en vivo al segundo, camisetas, clima y árbitros.
+            - **iPhone / iOS IPA (`Rugby-Pro-Max-iOS.ipa`)**: v4.0.5 app nativa SwiftUI + WebKit con ícono oficial y splash cinematográfica (instalar vía AltStore / Sideloadly / Xcode), **o instalación directa en 2 toques desde Safari** en `https://porotoo017.github.io/rugby-intelligence-engine/?v=4.0.5`.
+            - **Web Portable (`Rugby-Pro-Max-Web.zip`)**: v4.0.5 paquete web descargable completo (funciona incluso sin internet abriendo `Abrir-Rugby-Pro-Max-4.0.html` o `index.html`) + versión online en vivo en `https://porotoo017.github.io/rugby-intelligence-engine/?v=4.0.5`.
             - **Xcode + Brand Kit (`Rugby-Pro-Max-iOS-BrandKit.zip`)**: Proyecto Xcode completo (`ios/`), logo maestro 1024×1024, splashes y `AppIcon.appiconset`.
           files: |
             Rugby-Pro-Max.apk
             Rugby-Pro-Max-iOS.ipa
+            Rugby-Pro-Max-Web.zip
             Rugby-Pro-Max-iOS-BrandKit.zip

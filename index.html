@@ -10,7 +10,29 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Rugby Pro Max" />
-  <link rel="manifest" href="./manifest.json?v=4.0.4" />
+  <link rel="manifest" href="./manifest.json?v=4.0.5" />
+  <script>
+    (function () {
+      try {
+        var BUILD = '4.0.5';
+        if (localStorage.getItem('rugby_pro_max_build') !== BUILD) {
+          localStorage.setItem('rugby_pro_max_build', BUILD);
+          if ('caches' in window) {
+            caches.keys().then(function (keys) {
+              keys.forEach(function (k) {
+                if (k !== 'rugby-pro-max-v4.0.5') caches.delete(k);
+              });
+            });
+          }
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function (regs) {
+              regs.forEach(function (r) { r.update().catch(function () {}); });
+            });
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
   <link rel="icon" type="image/png" href="./icons/icon-192.png" />
   <link rel="alternate icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -1097,7 +1119,7 @@
             <a href="#inicio" class="brand" data-nav="inicio">
               <img src="./icons/icon-192.png" alt="Rugby Pro Max" class="brand-logo" />
               <span class="brand-title">Rugby Pro <span>Max</span></span>
-              <span class="ver-pill">v4.0</span>
+              <span class="ver-pill">v4.0.5</span>
             </a>
           </div>
           <div class="top-actions">
@@ -1155,6 +1177,6 @@
 
   <div id="onboardingOverlay" class="onboarding-overlay hidden" role="dialog" aria-modal="true"></div>
 
-  <script src="./app.js?v=4.0.4"></script>
+  <script src="./app.js?v=4.0.5"></script>
 </body>
 </html>

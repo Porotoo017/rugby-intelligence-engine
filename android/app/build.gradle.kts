@@ -13,8 +13,8 @@ android {
         applicationId = "com.rugbypro.max"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "4.0.3-Pro"
+        versionCode = 3
+        versionName = "4.0.5-Pro"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true

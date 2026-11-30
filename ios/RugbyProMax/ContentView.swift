@@ -1,7 +1,7 @@
 import SwiftUI
 import WebKit
 
-private let rugbyPortalURL = URL(string: "https://porotoo017.github.io/rugby-intelligence-engine/")!
+private let rugbyPortalURL = URL(string: "https://porotoo017.github.io/rugby-intelligence-engine/?v=4.0.5")!
 
 struct ContentView: View {
     @State private var showSplash = true
@@ -115,6 +115,7 @@ struct RugbyWebContainer: UIViewRepresentable {
 
         let webView = WKWebView(frame: .zero, configuration: config)
         webView.navigationDelegate = context.coordinator
+        webView.uiDelegate = context.coordinator
         webView.isOpaque = false
         webView.backgroundColor = UIColor(red: 11.0 / 255.0, green: 15.0 / 255.0, blue: 20.0 / 255.0, alpha: 1.0)
         webView.scrollView.backgroundColor = webView.backgroundColor
@@ -127,18 +128,18 @@ struct RugbyWebContainer: UIViewRepresentable {
 
         context.coordinator.webView = webView
         context.coordinator.lastReloadTrigger = reloadTrigger
-        webView.load(URLRequest(url: url, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: 20))
+        webView.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20))
         return webView
     }
 
     func updateUIView(_ uiView: WKWebView, context: Context) {
         if context.coordinator.lastReloadTrigger != reloadTrigger {
             context.coordinator.lastReloadTrigger = reloadTrigger
-            uiView.load(URLRequest(url: url, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: 20))
+            uiView.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20))
         }
     }
 
-    final class Coordinator: NSObject, WKNavigationDelegate {
+    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate {
         var parent: RugbyWebContainer
         weak var webView: WKWebView?
         var lastReloadTrigger = UUID()
@@ -179,6 +180,17 @@ struct RugbyWebContainer: UIViewRepresentable {
                 return
             }
             decisionHandler(.allow)
+        }
+
+        func webView(_ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration, for navigationAction: WKNavigationAction, windowFeatures: WKWindowFeatures) -> WKWebView? {
+            if let reqUrl = navigationAction.request.url {
+                if reqUrl.host != "porotoo017.github.io" {
+                    UIApplication.shared.open(reqUrl)
+                } else {
+                    webView.load(URLRequest(url: reqUrl))
+                }
+            }
+            return nil
         }
     }
 }

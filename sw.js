@@ -1,9 +1,10 @@
-const CACHE_NAME = 'rugby-pro-max-v4.0.4';
+const CACHE_NAME = 'rugby-pro-max-v4.0.5';
 const STATIC_ASSETS = [
   './',
+  './?v=4.0.5',
   './index.html',
-  './app.js?v=4.0.4',
-  './manifest.json?v=4.0.4',
+  './app.js?v=4.0.5',
+  './manifest.json?v=4.0.5',
   './assets/bg_rugby_action.jpg',
   './assets/bg_rugby_stadium.jpg',
   './assets/hero_stadium.jpg',
@@ -46,7 +47,7 @@ self.addEventListener('fetch', (event) => {
 
   if (isNetworkFirst) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.status === 200) {
             const clone = res.clone();

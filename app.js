@@ -1,11 +1,12 @@
 (() => {
   'use strict';
 
-  const APP_VERSION = '4.0.4-Pro';
+  const APP_VERSION = '4.0.5-Pro';
   const DATA_URL = './data/rugby_engine_output.json';
   const FALLBACK_URL = './rugby_engine_output.json';
   const APK_URL = 'https://github.com/Porotoo017/rugby-intelligence-engine/releases/download/v4.0-rugby-pro-max/Rugby-Pro-Max.apk';
   const IPA_URL = 'https://github.com/Porotoo017/rugby-intelligence-engine/releases/download/v4.0-rugby-pro-max/Rugby-Pro-Max-iOS.ipa';
+  const WEB_ZIP_URL = 'https://github.com/Porotoo017/rugby-intelligence-engine/releases/download/v4.0-rugby-pro-max/Rugby-Pro-Max-Web.zip';
 
   const ESPN_LEAGUES = [
     ['289234', 'World Rugby'],
@@ -677,6 +678,17 @@
     }
   }
 
+  function loadOfflineSeedScript() {
+    if (window.__RUGBY_OFFLINE_SEED__) return Promise.resolve(window.__RUGBY_OFFLINE_SEED__);
+    return new Promise((resolve) => {
+      const s = document.createElement('script');
+      s.src = './data/rugby_offline_seed.js?v=4.0.5';
+      s.onload = () => resolve(window.__RUGBY_OFFLINE_SEED__ || null);
+      s.onerror = () => resolve(null);
+      document.head.appendChild(s);
+    });
+  }
+
   async function loadData(force = false) {
     state.isSyncing = true;
     state.syncError = null;
@@ -687,10 +699,17 @@
     }
     const bust = `?t=${Date.now()}`;
     try {
-      let resp = await fetch(DATA_URL + bust, { cache: 'no-store' });
-      if (!resp.ok) resp = await fetch(FALLBACK_URL + bust, { cache: 'no-store' });
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      state.data = await resp.json();
+      let loadedData = null;
+      if (window.location.protocol !== 'file:') {
+        let resp = await fetch(DATA_URL + bust, { cache: 'no-store' }).catch(() => null);
+        if (!resp || !resp.ok) resp = await fetch(FALLBACK_URL + bust, { cache: 'no-store' }).catch(() => null);
+        if (resp && resp.ok) loadedData = await resp.json();
+      }
+      if (!loadedData) {
+        loadedData = await loadOfflineSeedScript();
+      }
+      if (!loadedData) throw new Error('Sin conexión o archivo local');
+      state.data = loadedData;
       if (state.data && state.data.urba && Array.isArray(state.data.urba.championships) && state.data.urba.championships.length) {
         const exists = state.data.urba.championships.some((c) => c.id === state.urbaChampId);
         if (!exists) state.urbaChampId = state.data.urba.championships[0].id;
@@ -1370,8 +1389,9 @@
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:9px;">
           <button id="settingsInstallPwaBtn" class="action-btn primary" type="button">Instalar App Web 4.0</button>
-          <a href="${APK_URL}" target="_blank" rel="noopener" class="action-btn gold">Descargar Android (.APK v4.0)</a>
-          <a href="${IPA_URL}" target="_blank" rel="noopener" class="action-btn">Descargar iPhone (.IPA v4.0)</a>
+          <a href="${WEB_ZIP_URL}" download="Rugby-Pro-Max-Web.zip" class="action-btn">Descargar Web Portable (.ZIP v4.0)</a>
+          <a href="${APK_URL}" download="Rugby-Pro-Max.apk" class="action-btn gold">Descargar Android (.APK v4.0)</a>
+          <a href="${IPA_URL}" download="Rugby-Pro-Max-iOS.ipa" class="action-btn">Descargar iPhone (.IPA v4.0)</a>
         </div>
       </div>
 
@@ -1912,10 +1932,11 @@
         </ol>
       </div>
       <div class="sheet-section">
-        <h3>Instaladores Nativos Oficiales v4.0</h3>
+        <h3>Descarga Directa Oficial v4.0.5</h3>
         <div style="display:flex;flex-wrap:wrap;gap:9px;">
-          <a href="${APK_URL}" target="_blank" rel="noopener" class="action-btn gold">Android (.APK v4.0)</a>
-          <a href="${IPA_URL}" target="_blank" rel="noopener" class="action-btn primary">iPhone (.IPA v4.0)</a>
+          <a href="${APK_URL}" download="Rugby-Pro-Max.apk" class="action-btn gold">Android (.APK v4.0)</a>
+          <a href="${IPA_URL}" download="Rugby-Pro-Max-iOS.ipa" class="action-btn primary">iPhone (.IPA v4.0)</a>
+          <a href="${WEB_ZIP_URL}" download="Rugby-Pro-Max-Web.zip" class="action-btn">Web Portable (.ZIP v4.0)</a>
         </div>
       </div>`;
     els.detailSheet.classList.remove('hidden');
@@ -1932,14 +1953,14 @@
   });
 
   // ==================== SERVICE WORKER + DYNAMIC POLLING ====================
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
     let reloadingForSw = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (reloadingForSw) return;
       reloadingForSw = true;
       window.location.reload();
     });
-    navigator.serviceWorker.register('./sw.js?v=4.0.4').then((reg) => {
+    navigator.serviceWorker.register('./sw.js').then((reg) => {
       reg.update().catch(() => {});
     }).catch(() => {});
   }
