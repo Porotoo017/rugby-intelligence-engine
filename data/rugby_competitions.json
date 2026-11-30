@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:31:29Z",
+  "updatedAt": "2026-11-30T03:03:21Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -401,13 +401,13 @@
               "name": "Toulon",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25986.png",
               "flagUrl": "",
-              "played": 9,
+              "played": 10,
               "won": 5,
               "tied": 0,
-              "lost": 4,
-              "pf": 239,
-              "pc": 197,
-              "diff": "+42",
+              "lost": 5,
+              "pf": 253,
+              "pc": 237,
+              "diff": "+16",
               "bonus": 6,
               "pts": 26
             },
@@ -443,6 +443,21 @@
             },
             {
               "pos": 10,
+              "name": "Clermont Auvergne",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25917.png",
+              "flagUrl": "",
+              "played": 10,
+              "won": 4,
+              "tied": 0,
+              "lost": 6,
+              "pf": 261,
+              "pc": 268,
+              "diff": "-7",
+              "bonus": 4,
+              "pts": 20
+            },
+            {
+              "pos": 11,
               "name": "Racing 92",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/99855.png",
               "flagUrl": "",
@@ -455,21 +470,6 @@
               "diff": "-59",
               "bonus": 3,
               "pts": 19
-            },
-            {
-              "pos": 11,
-              "name": "Clermont Auvergne",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25917.png",
-              "flagUrl": "",
-              "played": 9,
-              "won": 3,
-              "tied": 0,
-              "lost": 6,
-              "pf": 221,
-              "pc": 254,
-              "diff": "-33",
-              "bonus": 4,
-              "pts": 16
             },
             {
               "pos": 12,
