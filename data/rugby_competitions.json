@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:03:21Z",
+  "updatedAt": "2026-11-30T14:45:03Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -281,7 +281,7 @@
       "season": "Todo el año (Jul/Ago–Nov & SVNS)",
       "isArgentinaCore": true,
       "sortOrder": 2,
-      "matchesCount": 27,
+      "matchesCount": 30,
       "notes": "Cobertura completa UAR intacta.",
       "standings": []
     },
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 40,
+      "matchesCount": 33,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": [
         {
@@ -534,7 +534,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 11,
-      "matchesCount": 29,
+      "matchesCount": 26,
       "notes": "Liga intercontinental de clubes y franquicias del Hemisferio Norte y Sudáfrica.",
       "standings": [
         {
@@ -799,7 +799,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 12,
-      "matchesCount": 14,
+      "matchesCount": 13,
       "notes": "Primera división profesional del rugby inglés.",
       "standings": [
         {
