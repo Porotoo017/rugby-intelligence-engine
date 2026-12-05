@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:33:25Z",
+  "updatedAt": "2026-12-05T00:24:01Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -543,6 +543,36 @@
           "rows": [
             {
               "pos": 1,
+              "name": "Edinburgh",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25951.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 5,
+              "tied": 0,
+              "lost": 1,
+              "pf": 149,
+              "pc": 116,
+              "diff": "+33",
+              "bonus": 4,
+              "pts": 24
+            },
+            {
+              "pos": 2,
+              "name": "Leinster",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 4,
+              "tied": 0,
+              "lost": 2,
+              "pf": 194,
+              "pc": 88,
+              "diff": "+106",
+              "bonus": 7,
+              "pts": 23
+            },
+            {
+              "pos": 3,
               "name": "Glasgow Warriors",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25952.png",
               "flagUrl": "",
@@ -557,7 +587,7 @@
               "pts": 23
             },
             {
-              "pos": 2,
+              "pos": 4,
               "name": "Bulls",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25953.png",
               "flagUrl": "",
@@ -572,7 +602,7 @@
               "pts": 21
             },
             {
-              "pos": 3,
+              "pos": 5,
               "name": "Stormers",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25962.png",
               "flagUrl": "",
@@ -587,7 +617,7 @@
               "pts": 21
             },
             {
-              "pos": 4,
+              "pos": 6,
               "name": "Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25961.png",
               "flagUrl": "",
@@ -602,37 +632,22 @@
               "pts": 19
             },
             {
-              "pos": 5,
-              "name": "Edinburgh",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25951.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 4,
-              "tied": 0,
-              "lost": 1,
-              "pf": 123,
-              "pc": 95,
-              "diff": "+28",
-              "bonus": 3,
-              "pts": 19
-            },
-            {
-              "pos": 6,
-              "name": "Leinster",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 3,
-              "tied": 0,
-              "lost": 2,
-              "pf": 149,
-              "pc": 81,
-              "diff": "+68",
-              "bonus": 6,
-              "pts": 18
-            },
-            {
               "pos": 7,
+              "name": "Dragons",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 2,
+              "tied": 1,
+              "lost": 3,
+              "pf": 158,
+              "pc": 154,
+              "diff": "+4",
+              "bonus": 5,
+              "pts": 15
+            },
+            {
+              "pos": 8,
               "name": "Cardiff Blues",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
               "flagUrl": "",
@@ -647,32 +662,17 @@
               "pts": 14
             },
             {
-              "pos": 8,
-              "name": "Dragons",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 2,
-              "tied": 1,
-              "lost": 2,
-              "pf": 137,
-              "pc": 128,
-              "diff": "+9",
-              "bonus": 4,
-              "pts": 14
-            },
-            {
               "pos": 9,
               "name": "Ospreys",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
               "flagUrl": "",
-              "played": 5,
+              "played": 6,
               "won": 2,
               "tied": 0,
-              "lost": 3,
-              "pf": 112,
-              "pc": 147,
-              "diff": "-35",
+              "lost": 4,
+              "pf": 119,
+              "pc": 192,
+              "diff": "-73",
               "bonus": 3,
               "pts": 11
             },
@@ -823,6 +823,36 @@
             },
             {
               "pos": 2,
+              "name": "Bristol Rugby",
+              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 4,
+              "tied": 0,
+              "lost": 2,
+              "pf": 156,
+              "pc": 135,
+              "diff": "+21",
+              "bonus": 4,
+              "pts": 20
+            },
+            {
+              "pos": 3,
+              "name": "Bath Rugby",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 3,
+              "tied": 0,
+              "lost": 3,
+              "pf": 188,
+              "pc": 211,
+              "diff": "-23",
+              "bonus": 5,
+              "pts": 17
+            },
+            {
+              "pos": 4,
               "name": "Gloucester Rugby",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
               "flagUrl": "",
@@ -837,7 +867,7 @@
               "pts": 16
             },
             {
-              "pos": 3,
+              "pos": 5,
               "name": "Northampton Saints",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25907.png",
               "flagUrl": "",
@@ -852,7 +882,7 @@
               "pts": 16
             },
             {
-              "pos": 4,
+              "pos": 6,
               "name": "Saracens",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25909.png",
               "flagUrl": "",
@@ -865,36 +895,6 @@
               "diff": "+11",
               "bonus": 4,
               "pts": 16
-            },
-            {
-              "pos": 5,
-              "name": "Bath Rugby",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 3,
-              "tied": 0,
-              "lost": 2,
-              "pf": 162,
-              "pc": 173,
-              "diff": "-11",
-              "bonus": 4,
-              "pts": 16
-            },
-            {
-              "pos": 6,
-              "name": "Bristol Rugby",
-              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 3,
-              "tied": 0,
-              "lost": 2,
-              "pf": 118,
-              "pc": 109,
-              "diff": "+9",
-              "bonus": 3,
-              "pts": 15
             },
             {
               "pos": 7,
