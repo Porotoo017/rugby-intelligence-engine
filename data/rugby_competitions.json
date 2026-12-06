@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:41:42Z",
+  "updatedAt": "2026-12-06T18:25:02Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -281,7 +281,7 @@
       "season": "Todo el año (Jul/Ago–Nov & SVNS)",
       "isArgentinaCore": true,
       "sortOrder": 2,
-      "matchesCount": 30,
+      "matchesCount": 31,
       "notes": "Cobertura completa UAR intacta.",
       "standings": []
     },
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 39,
+      "matchesCount": 35,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": [
         {
@@ -916,30 +916,30 @@
               "name": "Sale Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25908.png",
               "flagUrl": "",
-              "played": 5,
+              "played": 6,
               "won": 2,
-              "tied": 0,
+              "tied": 1,
               "lost": 3,
-              "pf": 104,
-              "pc": 128,
+              "pf": 135,
+              "pc": 159,
               "diff": "-24",
-              "bonus": 2,
-              "pts": 10
+              "bonus": 3,
+              "pts": 13
             },
             {
               "pos": 9,
               "name": "Exeter Chiefs",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/116227.png",
               "flagUrl": "",
-              "played": 5,
+              "played": 6,
               "won": 1,
-              "tied": 0,
+              "tied": 1,
               "lost": 4,
-              "pf": 127,
-              "pc": 164,
+              "pf": 158,
+              "pc": 195,
               "diff": "-37",
-              "bonus": 6,
-              "pts": 10
+              "bonus": 7,
+              "pts": 13
             },
             {
               "pos": 10,
