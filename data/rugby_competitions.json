@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:22:20Z",
+  "updatedAt": "2026-12-06T09:41:42Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -323,6 +323,21 @@
             },
             {
               "pos": 2,
+              "name": "Stade Toulousain",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25922.png",
+              "flagUrl": "",
+              "played": 11,
+              "won": 8,
+              "tied": 0,
+              "lost": 3,
+              "pf": 328,
+              "pc": 256,
+              "diff": "+72",
+              "bonus": 5,
+              "pts": 37
+            },
+            {
+              "pos": 3,
               "name": "Bordeaux Begles",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/143737.png",
               "flagUrl": "",
@@ -337,37 +352,7 @@
               "pts": 32
             },
             {
-              "pos": 3,
-              "name": "Stade Toulousain",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25922.png",
-              "flagUrl": "",
-              "played": 10,
-              "won": 7,
-              "tied": 0,
-              "lost": 3,
-              "pf": 299,
-              "pc": 244,
-              "diff": "+55",
-              "bonus": 4,
-              "pts": 32
-            },
-            {
               "pos": 4,
-              "name": "Lyon",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/143736.png",
-              "flagUrl": "",
-              "played": 11,
-              "won": 7,
-              "tied": 0,
-              "lost": 4,
-              "pf": 346,
-              "pc": 315,
-              "diff": "+31",
-              "bonus": 4,
-              "pts": 32
-            },
-            {
-              "pos": 5,
               "name": "Montpellier Herault",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25918.png",
               "flagUrl": "",
@@ -378,6 +363,21 @@
               "pf": 328,
               "pc": 233,
               "diff": "+95",
+              "bonus": 4,
+              "pts": 32
+            },
+            {
+              "pos": 5,
+              "name": "Lyon",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/143736.png",
+              "flagUrl": "",
+              "played": 11,
+              "won": 7,
+              "tied": 0,
+              "lost": 4,
+              "pf": 346,
+              "pc": 315,
+              "diff": "+31",
               "bonus": 4,
               "pts": 32
             },
@@ -461,13 +461,13 @@
               "name": "Racing 92",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/99855.png",
               "flagUrl": "",
-              "played": 10,
+              "played": 11,
               "won": 4,
               "tied": 0,
-              "lost": 6,
-              "pf": 249,
-              "pc": 308,
-              "diff": "-59",
+              "lost": 7,
+              "pf": 261,
+              "pc": 337,
+              "diff": "-76",
               "bonus": 3,
               "pts": 19
             },
@@ -1399,7 +1399,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 20,
-      "matchesCount": 27,
+      "matchesCount": 31,
       "notes": "Máxima copa continental de clubes organizada por EPCR.",
       "standings": [
         {
@@ -1802,7 +1802,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 21,
-      "matchesCount": 21,
+      "matchesCount": 24,
       "notes": "Segunda copa continental europea con participación de franquicias sudafricanas e invitadas.",
       "standings": [
         {
