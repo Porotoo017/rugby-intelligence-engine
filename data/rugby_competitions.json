@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:40:01Z",
+  "updatedAt": "2026-12-06T01:22:20Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -281,7 +281,7 @@
       "season": "Todo el año (Jul/Ago–Nov & SVNS)",
       "isArgentinaCore": true,
       "sortOrder": 2,
-      "matchesCount": 29,
+      "matchesCount": 30,
       "notes": "Cobertura completa UAR intacta.",
       "standings": []
     },
@@ -308,16 +308,16 @@
           "rows": [
             {
               "pos": 1,
-              "name": "Stade Toulousain",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25922.png",
+              "name": "Pau",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/270567.png",
               "flagUrl": "",
               "played": 11,
               "won": 8,
               "tied": 0,
               "lost": 3,
-              "pf": 328,
-              "pc": 256,
-              "diff": "+72",
+              "pf": 428,
+              "pc": 300,
+              "diff": "+128",
               "bonus": 5,
               "pts": 37
             },
@@ -338,6 +338,21 @@
             },
             {
               "pos": 3,
+              "name": "Stade Toulousain",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25922.png",
+              "flagUrl": "",
+              "played": 10,
+              "won": 7,
+              "tied": 0,
+              "lost": 3,
+              "pf": 299,
+              "pc": 244,
+              "diff": "+55",
+              "bonus": 4,
+              "pts": 32
+            },
+            {
+              "pos": 4,
               "name": "Lyon",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/143736.png",
               "flagUrl": "",
@@ -352,7 +367,7 @@
               "pts": 32
             },
             {
-              "pos": 4,
+              "pos": 5,
               "name": "Montpellier Herault",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25918.png",
               "flagUrl": "",
@@ -363,21 +378,6 @@
               "pf": 328,
               "pc": 233,
               "diff": "+95",
-              "bonus": 4,
-              "pts": 32
-            },
-            {
-              "pos": 5,
-              "name": "Pau",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/270567.png",
-              "flagUrl": "",
-              "played": 10,
-              "won": 7,
-              "tied": 0,
-              "lost": 3,
-              "pf": 383,
-              "pc": 291,
-              "diff": "+92",
               "bonus": 4,
               "pts": 32
             },
@@ -446,13 +446,13 @@
               "name": "Stade Francais Paris",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25921.png",
               "flagUrl": "",
-              "played": 10,
+              "played": 11,
               "won": 4,
               "tied": 1,
-              "lost": 5,
-              "pf": 249,
-              "pc": 269,
-              "diff": "-20",
+              "lost": 6,
+              "pf": 258,
+              "pc": 314,
+              "diff": "-56",
               "bonus": 3,
               "pts": 21
             },
@@ -461,13 +461,13 @@
               "name": "Racing 92",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/99855.png",
               "flagUrl": "",
-              "played": 11,
+              "played": 10,
               "won": 4,
               "tied": 0,
-              "lost": 7,
-              "pf": 261,
-              "pc": 337,
-              "diff": "-76",
+              "lost": 6,
+              "pf": 249,
+              "pc": 308,
+              "diff": "-59",
               "bonus": 3,
               "pts": 19
             },
@@ -543,6 +543,21 @@
           "rows": [
             {
               "pos": 1,
+              "name": "Glasgow Warriors",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25952.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 4,
+              "tied": 2,
+              "lost": 0,
+              "pf": 158,
+              "pc": 122,
+              "diff": "+36",
+              "bonus": 5,
+              "pts": 25
+            },
+            {
+              "pos": 2,
               "name": "Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25961.png",
               "flagUrl": "",
@@ -557,7 +572,7 @@
               "pts": 24
             },
             {
-              "pos": 2,
+              "pos": 3,
               "name": "Edinburgh",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25951.png",
               "flagUrl": "",
@@ -572,7 +587,7 @@
               "pts": 24
             },
             {
-              "pos": 3,
+              "pos": 4,
               "name": "Leinster",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
               "flagUrl": "",
@@ -584,21 +599,6 @@
               "pc": 88,
               "diff": "+106",
               "bonus": 7,
-              "pts": 23
-            },
-            {
-              "pos": 4,
-              "name": "Glasgow Warriors",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25952.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 4,
-              "tied": 1,
-              "lost": 0,
-              "pf": 148,
-              "pc": 112,
-              "diff": "+36",
-              "bonus": 5,
               "pts": 23
             },
             {
@@ -633,6 +633,21 @@
             },
             {
               "pos": 7,
+              "name": "Connacht",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25923.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 3,
+              "tied": 0,
+              "lost": 3,
+              "pf": 143,
+              "pc": 185,
+              "diff": "-42",
+              "bonus": 3,
+              "pts": 15
+            },
+            {
+              "pos": 8,
               "name": "Dragons",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
               "flagUrl": "",
@@ -647,7 +662,22 @@
               "pts": 15
             },
             {
-              "pos": 8,
+              "pos": 9,
+              "name": "Munster",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 2,
+              "tied": 1,
+              "lost": 3,
+              "pf": 119,
+              "pc": 118,
+              "diff": "+1",
+              "bonus": 5,
+              "pts": 15
+            },
+            {
+              "pos": 10,
               "name": "Cardiff Blues",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
               "flagUrl": "",
@@ -662,7 +692,7 @@
               "pts": 14
             },
             {
-              "pos": 9,
+              "pos": 11,
               "name": "Lions",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25958.png",
               "flagUrl": "",
@@ -677,7 +707,7 @@
               "pts": 14
             },
             {
-              "pos": 10,
+              "pos": 12,
               "name": "Ulster",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25926.png",
               "flagUrl": "",
@@ -692,7 +722,22 @@
               "pts": 14
             },
             {
-              "pos": 11,
+              "pos": 13,
+              "name": "Benetton Treviso",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 1,
+              "tied": 2,
+              "lost": 3,
+              "pf": 125,
+              "pc": 114,
+              "diff": "+11",
+              "bonus": 5,
+              "pts": 13
+            },
+            {
+              "pos": 14,
               "name": "Ospreys",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
               "flagUrl": "",
@@ -707,77 +752,32 @@
               "pts": 11
             },
             {
-              "pos": 12,
-              "name": "Benetton Treviso",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 1,
-              "tied": 1,
-              "lost": 3,
-              "pf": 115,
-              "pc": 104,
-              "diff": "+11",
-              "bonus": 5,
-              "pts": 11
-            },
-            {
-              "pos": 13,
-              "name": "Connacht",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25923.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 2,
-              "tied": 0,
-              "lost": 3,
-              "pf": 109,
-              "pc": 161,
-              "diff": "-52",
-              "bonus": 2,
-              "pts": 10
-            },
-            {
-              "pos": 14,
-              "name": "Munster",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 1,
-              "tied": 1,
-              "lost": 3,
-              "pf": 93,
-              "pc": 113,
-              "diff": "-20",
-              "bonus": 4,
-              "pts": 10
-            },
-            {
               "pos": 15,
               "name": "Scarlets",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25966.png",
               "flagUrl": "",
-              "played": 5,
+              "played": 6,
               "won": 1,
               "tied": 0,
-              "lost": 4,
-              "pf": 134,
-              "pc": 191,
-              "diff": "-57",
-              "bonus": 5,
-              "pts": 9
+              "lost": 5,
+              "pf": 158,
+              "pc": 225,
+              "diff": "-67",
+              "bonus": 6,
+              "pts": 10
             },
             {
               "pos": 16,
               "name": "Zebre",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/167124.png",
               "flagUrl": "",
-              "played": 5,
+              "played": 6,
               "won": 0,
               "tied": 0,
-              "lost": 5,
-              "pf": 93,
-              "pc": 199,
-              "diff": "-106",
+              "lost": 6,
+              "pf": 98,
+              "pc": 225,
+              "diff": "-127",
               "bonus": 2,
               "pts": 2
             }
@@ -838,6 +838,21 @@
             },
             {
               "pos": 3,
+              "name": "Saracens",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25909.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 4,
+              "tied": 0,
+              "lost": 2,
+              "pf": 172,
+              "pc": 158,
+              "diff": "+14",
+              "bonus": 5,
+              "pts": 21
+            },
+            {
+              "pos": 4,
               "name": "Bristol Rugby",
               "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
               "flagUrl": "",
@@ -852,7 +867,22 @@
               "pts": 20
             },
             {
-              "pos": 4,
+              "pos": 5,
+              "name": "Northampton Saints",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25907.png",
+              "flagUrl": "",
+              "played": 6,
+              "won": 3,
+              "tied": 0,
+              "lost": 3,
+              "pf": 219,
+              "pc": 188,
+              "diff": "+31",
+              "bonus": 6,
+              "pts": 18
+            },
+            {
+              "pos": 6,
               "name": "Bath Rugby",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
               "flagUrl": "",
@@ -865,36 +895,6 @@
               "diff": "-23",
               "bonus": 5,
               "pts": 17
-            },
-            {
-              "pos": 5,
-              "name": "Northampton Saints",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25907.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 3,
-              "tied": 0,
-              "lost": 2,
-              "pf": 191,
-              "pc": 157,
-              "diff": "+34",
-              "bonus": 4,
-              "pts": 16
-            },
-            {
-              "pos": 6,
-              "name": "Saracens",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25909.png",
-              "flagUrl": "",
-              "played": 5,
-              "won": 3,
-              "tied": 0,
-              "lost": 2,
-              "pf": 141,
-              "pc": 130,
-              "diff": "+11",
-              "bonus": 4,
-              "pts": 16
             },
             {
               "pos": 7,
