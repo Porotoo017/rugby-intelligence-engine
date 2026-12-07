@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:25:02Z",
+  "updatedAt": "2026-12-07T01:38:49Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -341,13 +341,13 @@
               "name": "Bordeaux Begles",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/143737.png",
               "flagUrl": "",
-              "played": 10,
+              "played": 11,
               "won": 7,
               "tied": 0,
-              "lost": 3,
-              "pf": 313,
-              "pc": 217,
-              "diff": "+96",
+              "lost": 4,
+              "pf": 319,
+              "pc": 237,
+              "diff": "+82",
               "bonus": 4,
               "pts": 32
             },
@@ -383,6 +383,21 @@
             },
             {
               "pos": 6,
+              "name": "Toulon",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25986.png",
+              "flagUrl": "",
+              "played": 11,
+              "won": 6,
+              "tied": 0,
+              "lost": 5,
+              "pf": 273,
+              "pc": 243,
+              "diff": "+30",
+              "bonus": 7,
+              "pts": 31
+            },
+            {
+              "pos": 7,
               "name": "La Rochelle",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/119318.png",
               "flagUrl": "",
@@ -394,21 +409,6 @@
               "pc": 289,
               "diff": "-21",
               "bonus": 2,
-              "pts": 26
-            },
-            {
-              "pos": 7,
-              "name": "Toulon",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25986.png",
-              "flagUrl": "",
-              "played": 10,
-              "won": 5,
-              "tied": 0,
-              "lost": 5,
-              "pf": 253,
-              "pc": 237,
-              "diff": "+16",
-              "bonus": 6,
               "pts": 26
             },
             {
@@ -799,7 +799,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 12,
-      "matchesCount": 14,
+      "matchesCount": 15,
       "notes": "Primera división profesional del rugby inglés.",
       "standings": [
         {
