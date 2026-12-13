@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:20:38Z",
+  "updatedAt": "2026-12-13T09:23:03Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -1600,6 +1600,21 @@
           "rows": [
             {
               "pos": 1,
+              "name": "Munster",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
+              "flagUrl": "",
+              "played": 2,
+              "won": 2,
+              "tied": 0,
+              "lost": 0,
+              "pf": 48,
+              "pc": 39,
+              "diff": "+9",
+              "bonus": 0,
+              "pts": 8
+            },
+            {
+              "pos": 2,
               "name": "Stormers",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25962.png",
               "flagUrl": "",
@@ -1612,21 +1627,6 @@
               "diff": "+37",
               "bonus": 1,
               "pts": 5
-            },
-            {
-              "pos": 2,
-              "name": "Munster",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
-              "flagUrl": "",
-              "played": 1,
-              "won": 1,
-              "tied": 0,
-              "lost": 0,
-              "pf": 33,
-              "pc": 25,
-              "diff": "+8",
-              "bonus": 0,
-              "pts": 4
             },
             {
               "pos": 3,
@@ -1660,6 +1660,21 @@
             },
             {
               "pos": 5,
+              "name": "Bristol Rugby",
+              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
+              "flagUrl": "",
+              "played": 2,
+              "won": 0,
+              "tied": 0,
+              "lost": 2,
+              "pf": 26,
+              "pc": 64,
+              "diff": "-38",
+              "bonus": 1,
+              "pts": 1
+            },
+            {
+              "pos": 6,
               "name": "Racing 92",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/99855.png",
               "flagUrl": "",
@@ -1670,21 +1685,6 @@
               "pf": 25,
               "pc": 33,
               "diff": "-8",
-              "bonus": 0,
-              "pts": 0
-            },
-            {
-              "pos": 6,
-              "name": "Bristol Rugby",
-              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
-              "flagUrl": "",
-              "played": 1,
-              "won": 0,
-              "tied": 0,
-              "lost": 1,
-              "pf": 12,
-              "pc": 49,
-              "diff": "-37",
               "bonus": 0,
               "pts": 0
             }
@@ -1741,6 +1741,36 @@
             },
             {
               "pos": 4,
+              "name": "Bath Rugby",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
+              "flagUrl": "",
+              "played": 2,
+              "won": 1,
+              "tied": 0,
+              "lost": 1,
+              "pf": 54,
+              "pc": 67,
+              "diff": "-13",
+              "bonus": 0,
+              "pts": 4
+            },
+            {
+              "pos": 5,
+              "name": "Cardiff Blues",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
+              "flagUrl": "",
+              "played": 2,
+              "won": 0,
+              "tied": 0,
+              "lost": 2,
+              "pf": 47,
+              "pc": 68,
+              "diff": "-21",
+              "bonus": 1,
+              "pts": 1
+            },
+            {
+              "pos": 6,
               "name": "Stade Francais Paris",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25921.png",
               "flagUrl": "",
@@ -1753,36 +1783,6 @@
               "diff": "-43",
               "bonus": 1,
               "pts": 1
-            },
-            {
-              "pos": 5,
-              "name": "Cardiff Blues",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
-              "flagUrl": "",
-              "played": 1,
-              "won": 0,
-              "tied": 0,
-              "lost": 1,
-              "pf": 12,
-              "pc": 28,
-              "diff": "-16",
-              "bonus": 0,
-              "pts": 0
-            },
-            {
-              "pos": 6,
-              "name": "Bath Rugby",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
-              "flagUrl": "",
-              "played": 1,
-              "won": 0,
-              "tied": 0,
-              "lost": 1,
-              "pf": 14,
-              "pc": 32,
-              "diff": "-18",
-              "bonus": 0,
-              "pts": 0
             }
           ]
         }
@@ -2109,7 +2109,7 @@
       "season": "Agosto – Octubre",
       "isArgentinaCore": false,
       "sortOrder": 30,
-      "matchesCount": 6,
+      "matchesCount": 4,
       "notes": "Torneo anual del Hemisferio Sur donde compiten Los Pumas.",
       "standings": []
     },
