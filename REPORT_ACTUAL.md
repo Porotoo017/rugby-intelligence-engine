@@ -1,5 +1,5 @@
 # Rugby Intelligence Pro — Sync Report
 
-- Generated: `13/12/2026 · 06:23`
-- Total Matches: **377** (`live: 0`, `scheduled: 204`, `finished: 173`)
-- History DB: **356** logged matches | **129** team rosters | **363** verified crests
+- Generated: `13/12/2026 · 22:29`
+- Total Matches: **386** (`live: 0`, `scheduled: 190`, `finished: 196`)
+- History DB: **379** logged matches | **130** team rosters | **363** verified crests
