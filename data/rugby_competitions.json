@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:59:47Z",
+  "updatedAt": "2026-12-19T21:00:19Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 48,
+      "matchesCount": 47,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": []
     },
@@ -326,6 +326,21 @@
           "rows": [
             {
               "pos": 1,
+              "name": "Leinster",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
+              "flagUrl": "",
+              "played": 7,
+              "won": 5,
+              "tied": 0,
+              "lost": 2,
+              "pf": 233,
+              "pc": 102,
+              "diff": "+131",
+              "bonus": 8,
+              "pts": 28
+            },
+            {
+              "pos": 2,
               "name": "Stormers",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25962.png",
               "flagUrl": "",
@@ -340,22 +355,22 @@
               "pts": 27
             },
             {
-              "pos": 2,
+              "pos": 3,
               "name": "Glasgow Warriors",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25952.png",
               "flagUrl": "",
-              "played": 6,
+              "played": 7,
               "won": 4,
               "tied": 2,
-              "lost": 0,
-              "pf": 158,
-              "pc": 122,
-              "diff": "+36",
+              "lost": 1,
+              "pf": 172,
+              "pc": 161,
+              "diff": "+11",
               "bonus": 5,
               "pts": 25
             },
             {
-              "pos": 3,
+              "pos": 4,
               "name": "Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25961.png",
               "flagUrl": "",
@@ -370,7 +385,7 @@
               "pts": 24
             },
             {
-              "pos": 4,
+              "pos": 5,
               "name": "Edinburgh",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25951.png",
               "flagUrl": "",
@@ -383,21 +398,6 @@
               "diff": "+33",
               "bonus": 4,
               "pts": 24
-            },
-            {
-              "pos": 5,
-              "name": "Leinster",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
-              "flagUrl": "",
-              "played": 6,
-              "won": 4,
-              "tied": 0,
-              "lost": 2,
-              "pf": 194,
-              "pc": 88,
-              "diff": "+106",
-              "bonus": 7,
-              "pts": 23
             },
             {
               "pos": 6,
@@ -669,15 +669,15 @@
               "name": "Northampton Saints",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25907.png",
               "flagUrl": "",
-              "played": 6,
+              "played": 7,
               "won": 3,
-              "tied": 0,
+              "tied": 1,
               "lost": 3,
-              "pf": 219,
-              "pc": 188,
+              "pf": 238,
+              "pc": 207,
               "diff": "+31",
               "bonus": 6,
-              "pts": 18
+              "pts": 20
             },
             {
               "pos": 7,
@@ -696,6 +696,21 @@
             },
             {
               "pos": 8,
+              "name": "Exeter Chiefs",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/116227.png",
+              "flagUrl": "",
+              "played": 7,
+              "won": 1,
+              "tied": 2,
+              "lost": 4,
+              "pf": 177,
+              "pc": 214,
+              "diff": "-37",
+              "bonus": 7,
+              "pts": 15
+            },
+            {
+              "pos": 9,
               "name": "Harlequins",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25901.png",
               "flagUrl": "",
@@ -708,21 +723,6 @@
               "diff": "-51",
               "bonus": 6,
               "pts": 14
-            },
-            {
-              "pos": 9,
-              "name": "Exeter Chiefs",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/116227.png",
-              "flagUrl": "",
-              "played": 6,
-              "won": 1,
-              "tied": 1,
-              "lost": 4,
-              "pf": 158,
-              "pc": 195,
-              "diff": "-37",
-              "bonus": 7,
-              "pts": 13
             },
             {
               "pos": 10,
