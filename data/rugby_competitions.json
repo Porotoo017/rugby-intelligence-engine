@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:57:47Z",
+  "updatedAt": "2026-12-20T18:08:35Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -621,6 +621,21 @@
             },
             {
               "pos": 3,
+              "name": "Bristol Rugby",
+              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
+              "flagUrl": "",
+              "played": 7,
+              "won": 5,
+              "tied": 0,
+              "lost": 2,
+              "pf": 183,
+              "pc": 150,
+              "diff": "+33",
+              "bonus": 5,
+              "pts": 25
+            },
+            {
+              "pos": 4,
               "name": "Bath Rugby",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
               "flagUrl": "",
@@ -635,7 +650,7 @@
               "pts": 22
             },
             {
-              "pos": 4,
+              "pos": 5,
               "name": "Gloucester Rugby",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
               "flagUrl": "",
@@ -648,21 +663,6 @@
               "diff": "+85",
               "bonus": 5,
               "pts": 21
-            },
-            {
-              "pos": 5,
-              "name": "Bristol Rugby",
-              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
-              "flagUrl": "",
-              "played": 6,
-              "won": 4,
-              "tied": 0,
-              "lost": 2,
-              "pf": 156,
-              "pc": 135,
-              "diff": "+21",
-              "bonus": 4,
-              "pts": 20
             },
             {
               "pos": 6,
@@ -714,13 +714,13 @@
               "name": "Harlequins",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25901.png",
               "flagUrl": "",
-              "played": 6,
+              "played": 7,
               "won": 2,
               "tied": 0,
-              "lost": 4,
-              "pf": 133,
-              "pc": 184,
-              "diff": "-51",
+              "lost": 5,
+              "pf": 148,
+              "pc": 211,
+              "diff": "-63",
               "bonus": 6,
               "pts": 14
             },
