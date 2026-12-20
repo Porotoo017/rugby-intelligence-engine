@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:18:08Z",
+  "updatedAt": "2026-12-20T07:25:12Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 21,
+      "matchesCount": 47,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": []
     },
@@ -317,7 +317,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 11,
-      "matchesCount": 22,
+      "matchesCount": 39,
       "notes": "Liga intercontinental de clubes y franquicias del Hemisferio Norte y Sudáfrica.",
       "standings": [
         {
@@ -341,6 +341,21 @@
             },
             {
               "pos": 2,
+              "name": "Stormers",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25962.png",
+              "flagUrl": "",
+              "played": 7,
+              "won": 5,
+              "tied": 0,
+              "lost": 2,
+              "pf": 247,
+              "pc": 154,
+              "diff": "+93",
+              "bonus": 7,
+              "pts": 27
+            },
+            {
+              "pos": 3,
               "name": "Bulls",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25953.png",
               "flagUrl": "",
@@ -355,7 +370,7 @@
               "pts": 26
             },
             {
-              "pos": 3,
+              "pos": 4,
               "name": "Edinburgh",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25951.png",
               "flagUrl": "",
@@ -370,7 +385,7 @@
               "pts": 26
             },
             {
-              "pos": 4,
+              "pos": 5,
               "name": "Glasgow Warriors",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25952.png",
               "flagUrl": "",
@@ -385,7 +400,7 @@
               "pts": 25
             },
             {
-              "pos": 5,
+              "pos": 6,
               "name": "Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25961.png",
               "flagUrl": "",
@@ -398,21 +413,6 @@
               "diff": "+38",
               "bonus": 4,
               "pts": 24
-            },
-            {
-              "pos": 6,
-              "name": "Stormers",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25962.png",
-              "flagUrl": "",
-              "played": 6,
-              "won": 4,
-              "tied": 0,
-              "lost": 2,
-              "pf": 190,
-              "pc": 139,
-              "diff": "+51",
-              "bonus": 6,
-              "pts": 22
             },
             {
               "pos": 7,
@@ -476,6 +476,21 @@
             },
             {
               "pos": 11,
+              "name": "Benetton Treviso",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
+              "flagUrl": "",
+              "played": 7,
+              "won": 2,
+              "tied": 2,
+              "lost": 3,
+              "pf": 146,
+              "pc": 131,
+              "diff": "+15",
+              "bonus": 5,
+              "pts": 17
+            },
+            {
+              "pos": 12,
               "name": "Dragons",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
               "flagUrl": "",
@@ -490,34 +505,19 @@
               "pts": 15
             },
             {
-              "pos": 12,
+              "pos": 13,
               "name": "Lions",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25958.png",
               "flagUrl": "",
-              "played": 6,
+              "played": 7,
               "won": 3,
               "tied": 0,
-              "lost": 3,
-              "pf": 146,
-              "pc": 192,
-              "diff": "-46",
+              "lost": 4,
+              "pf": 161,
+              "pc": 249,
+              "diff": "-88",
               "bonus": 2,
               "pts": 14
-            },
-            {
-              "pos": 13,
-              "name": "Benetton Treviso",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
-              "flagUrl": "",
-              "played": 6,
-              "won": 1,
-              "tied": 2,
-              "lost": 3,
-              "pf": 125,
-              "pc": 114,
-              "diff": "+11",
-              "bonus": 5,
-              "pts": 13
             },
             {
               "pos": 14,
@@ -554,15 +554,15 @@
               "name": "Zebre",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/167124.png",
               "flagUrl": "",
-              "played": 6,
+              "played": 7,
               "won": 0,
               "tied": 0,
-              "lost": 6,
-              "pf": 98,
-              "pc": 225,
-              "diff": "-127",
-              "bonus": 2,
-              "pts": 2
+              "lost": 7,
+              "pf": 115,
+              "pc": 246,
+              "diff": "-131",
+              "bonus": 3,
+              "pts": 3
             }
           ]
         }
@@ -582,7 +582,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 12,
-      "matchesCount": 10,
+      "matchesCount": 24,
       "notes": "Primera división profesional del rugby inglés.",
       "standings": [
         {
@@ -1122,7 +1122,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 20,
-      "matchesCount": 24,
+      "matchesCount": 50,
       "notes": "Máxima copa continental de clubes organizada por EPCR.",
       "standings": [
         {
@@ -1525,7 +1525,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 21,
-      "matchesCount": 19,
+      "matchesCount": 42,
       "notes": "Segunda copa continental europea con participación de franquicias sudafricanas e invitadas.",
       "standings": [
         {
@@ -1832,7 +1832,7 @@
       "season": "Agosto – Octubre",
       "isArgentinaCore": false,
       "sortOrder": 30,
-      "matchesCount": 2,
+      "matchesCount": 6,
       "notes": "Torneo anual del Hemisferio Sur donde compiten Los Pumas.",
       "standings": []
     },
