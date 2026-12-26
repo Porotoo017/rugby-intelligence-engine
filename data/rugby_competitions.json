@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:10:23Z",
+  "updatedAt": "2026-12-26T21:14:49Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -281,7 +281,7 @@
       "season": "Todo el año (Jul/Ago–Nov & SVNS)",
       "isArgentinaCore": true,
       "sortOrder": 2,
-      "matchesCount": 6,
+      "matchesCount": 1,
       "notes": "Cobertura completa UAR intacta.",
       "standings": []
     },
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 55,
+      "matchesCount": 22,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": []
     },
@@ -317,7 +317,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 11,
-      "matchesCount": 47,
+      "matchesCount": 22,
       "notes": "Liga intercontinental de clubes y franquicias del Hemisferio Norte y Sudáfrica.",
       "standings": [
         {
@@ -506,6 +506,21 @@
             },
             {
               "pos": 13,
+              "name": "Ospreys",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 3,
+              "tied": 0,
+              "lost": 5,
+              "pf": 178,
+              "pc": 262,
+              "diff": "-84",
+              "bonus": 4,
+              "pts": 16
+            },
+            {
+              "pos": 14,
               "name": "Lions",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25958.png",
               "flagUrl": "",
@@ -520,32 +535,17 @@
               "pts": 14
             },
             {
-              "pos": 14,
-              "name": "Ospreys",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 2,
-              "tied": 0,
-              "lost": 5,
-              "pf": 133,
-              "pc": 242,
-              "diff": "-109",
-              "bonus": 3,
-              "pts": 11
-            },
-            {
               "pos": 15,
               "name": "Scarlets",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25966.png",
               "flagUrl": "",
-              "played": 7,
+              "played": 8,
               "won": 1,
               "tied": 0,
-              "lost": 6,
-              "pf": 158,
-              "pc": 235,
-              "diff": "-77",
+              "lost": 7,
+              "pf": 178,
+              "pc": 280,
+              "diff": "-102",
               "bonus": 6,
               "pts": 10
             },
@@ -582,7 +582,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 12,
-      "matchesCount": 24,
+      "matchesCount": 10,
       "notes": "Primera división profesional del rugby inglés.",
       "standings": [
         {
@@ -621,6 +621,21 @@
             },
             {
               "pos": 3,
+              "name": "Gloucester Rugby",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 5,
+              "tied": 0,
+              "lost": 3,
+              "pf": 267,
+              "pc": 179,
+              "diff": "+88",
+              "bonus": 6,
+              "pts": 26
+            },
+            {
+              "pos": 4,
               "name": "Saracens",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25909.png",
               "flagUrl": "",
@@ -635,7 +650,7 @@
               "pts": 26
             },
             {
-              "pos": 4,
+              "pos": 5,
               "name": "Bath Rugby",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
               "flagUrl": "",
@@ -648,21 +663,6 @@
               "diff": "+37",
               "bonus": 6,
               "pts": 22
-            },
-            {
-              "pos": 5,
-              "name": "Gloucester Rugby",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 4,
-              "tied": 0,
-              "lost": 3,
-              "pf": 238,
-              "pc": 153,
-              "diff": "+85",
-              "bonus": 5,
-              "pts": 21
             },
             {
               "pos": 6,
@@ -684,15 +684,15 @@
               "name": "Sale Sharks",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25908.png",
               "flagUrl": "",
-              "played": 7,
+              "played": 8,
               "won": 3,
               "tied": 1,
-              "lost": 3,
-              "pf": 166,
-              "pc": 183,
-              "diff": "-17",
-              "bonus": 3,
-              "pts": 17
+              "lost": 4,
+              "pf": 192,
+              "pc": 212,
+              "diff": "-20",
+              "bonus": 5,
+              "pts": 19
             },
             {
               "pos": 8,
@@ -1107,7 +1107,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 20,
-      "matchesCount": 36,
+      "matchesCount": 24,
       "notes": "Máxima copa continental de clubes organizada por EPCR.",
       "standings": [
         {
@@ -1510,7 +1510,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 21,
-      "matchesCount": 33,
+      "matchesCount": 18,
       "notes": "Segunda copa continental europea con participación de franquicias sudafricanas e invitadas.",
       "standings": [
         {
