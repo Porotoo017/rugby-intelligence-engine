@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:46:46Z",
+  "updatedAt": "2026-12-26T17:10:23Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -416,6 +416,21 @@
             },
             {
               "pos": 7,
+              "name": "Cardiff Blues",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 4,
+              "tied": 0,
+              "lost": 4,
+              "pf": 179,
+              "pc": 175,
+              "diff": "+4",
+              "bonus": 4,
+              "pts": 20
+            },
+            {
+              "pos": 8,
               "name": "Connacht",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25923.png",
               "flagUrl": "",
@@ -428,21 +443,6 @@
               "diff": "-39",
               "bonus": 4,
               "pts": 20
-            },
-            {
-              "pos": 8,
-              "name": "Cardiff Blues",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 4,
-              "tied": 0,
-              "lost": 3,
-              "pf": 160,
-              "pc": 153,
-              "diff": "+7",
-              "bonus": 3,
-              "pts": 19
             },
             {
               "pos": 9,
@@ -461,6 +461,21 @@
             },
             {
               "pos": 10,
+              "name": "Dragons",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 3,
+              "tied": 1,
+              "lost": 4,
+              "pf": 195,
+              "pc": 199,
+              "diff": "-4",
+              "bonus": 5,
+              "pts": 19
+            },
+            {
+              "pos": 11,
               "name": "Ulster",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25926.png",
               "flagUrl": "",
@@ -475,7 +490,7 @@
               "pts": 19
             },
             {
-              "pos": 11,
+              "pos": 12,
               "name": "Benetton Treviso",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
               "flagUrl": "",
@@ -488,21 +503,6 @@
               "diff": "+15",
               "bonus": 5,
               "pts": 17
-            },
-            {
-              "pos": 12,
-              "name": "Dragons",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25967.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 2,
-              "tied": 1,
-              "lost": 4,
-              "pf": 173,
-              "pc": 180,
-              "diff": "-7",
-              "bonus": 5,
-              "pts": 15
             },
             {
               "pos": 13,
@@ -591,6 +591,21 @@
           "rows": [
             {
               "pos": 1,
+              "name": "Bristol Rugby",
+              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 6,
+              "tied": 0,
+              "lost": 2,
+              "pf": 219,
+              "pc": 164,
+              "diff": "+55",
+              "bonus": 6,
+              "pts": 30
+            },
+            {
+              "pos": 2,
               "name": "Leicester Tigers",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25903.png",
               "flagUrl": "",
@@ -605,7 +620,7 @@
               "pts": 27
             },
             {
-              "pos": 2,
+              "pos": 3,
               "name": "Saracens",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25909.png",
               "flagUrl": "",
@@ -618,21 +633,6 @@
               "diff": "+27",
               "bonus": 6,
               "pts": 26
-            },
-            {
-              "pos": 3,
-              "name": "Bristol Rugby",
-              "crestUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Bristol_Bears_logo.svg/250px-Bristol_Bears_logo.svg.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 5,
-              "tied": 0,
-              "lost": 2,
-              "pf": 183,
-              "pc": 150,
-              "diff": "+33",
-              "bonus": 5,
-              "pts": 25
             },
             {
               "pos": 4,
@@ -729,13 +729,13 @@
               "name": "Newcastle Falcons",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25906.png",
               "flagUrl": "",
-              "played": 7,
+              "played": 8,
               "won": 1,
               "tied": 0,
-              "lost": 6,
-              "pf": 159,
-              "pc": 289,
-              "diff": "-130",
+              "lost": 7,
+              "pf": 173,
+              "pc": 325,
+              "diff": "-152",
               "bonus": 5,
               "pts": 9
             }
