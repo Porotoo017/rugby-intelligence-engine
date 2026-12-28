@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:17:03Z",
+  "updatedAt": "2026-12-28T01:51:13Z",
   "schemaSQL": "CREATE TABLE IF NOT EXISTS competitions (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    region TEXT NOT NULL,\n    category TEXT NOT NULL,\n    group_key TEXT NOT NULL,\n    source TEXT NOT NULL,\n    external_id TEXT,\n    teams_count INTEGER NOT NULL,\n    teams_note TEXT,\n    season_window TEXT NOT NULL,\n    is_argentina_core INTEGER DEFAULT 0,\n    sort_order INTEGER DEFAULT 50,\n    matches_count INTEGER DEFAULT 0,\n    updated_at TEXT\n);",
   "categories": [
     {
@@ -281,7 +281,7 @@
       "season": "Todo el año (Jul/Ago–Nov & SVNS)",
       "isArgentinaCore": true,
       "sortOrder": 2,
-      "matchesCount": 6,
+      "matchesCount": 1,
       "notes": "Cobertura completa UAR intacta.",
       "standings": []
     },
@@ -299,7 +299,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 10,
-      "matchesCount": 60,
+      "matchesCount": 28,
       "notes": "Diferenciado explícitamente del Top 14 de la URBA (Buenos Aires).",
       "standings": []
     },
@@ -317,7 +317,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 11,
-      "matchesCount": 47,
+      "matchesCount": 22,
       "notes": "Liga intercontinental de clubes y franquicias del Hemisferio Norte y Sudáfrica.",
       "standings": [
         {
@@ -344,13 +344,13 @@
               "name": "Leinster",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25924.png",
               "flagUrl": "",
-              "played": 7,
+              "played": 8,
               "won": 5,
               "tied": 0,
-              "lost": 2,
-              "pf": 233,
-              "pc": 102,
-              "diff": "+131",
+              "lost": 3,
+              "pf": 240,
+              "pc": 126,
+              "diff": "+114",
               "bonus": 8,
               "pts": 28
             },
@@ -431,6 +431,21 @@
             },
             {
               "pos": 8,
+              "name": "Munster",
+              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
+              "flagUrl": "",
+              "played": 8,
+              "won": 4,
+              "tied": 1,
+              "lost": 3,
+              "pf": 153,
+              "pc": 125,
+              "diff": "+28",
+              "bonus": 5,
+              "pts": 23
+            },
+            {
+              "pos": 9,
               "name": "Benetton Treviso",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25927.png",
               "flagUrl": "",
@@ -445,7 +460,7 @@
               "pts": 22
             },
             {
-              "pos": 9,
+              "pos": 10,
               "name": "Cardiff Blues",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25965.png",
               "flagUrl": "",
@@ -460,7 +475,7 @@
               "pts": 20
             },
             {
-              "pos": 10,
+              "pos": 11,
               "name": "Connacht",
               "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25923.png",
               "flagUrl": "",
@@ -473,21 +488,6 @@
               "diff": "-61",
               "bonus": 4,
               "pts": 20
-            },
-            {
-              "pos": 11,
-              "name": "Munster",
-              "crestUrl": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
-              "flagUrl": "",
-              "played": 7,
-              "won": 3,
-              "tied": 1,
-              "lost": 3,
-              "pf": 129,
-              "pc": 118,
-              "diff": "+11",
-              "bonus": 5,
-              "pts": 19
             },
             {
               "pos": 12,
@@ -582,7 +582,7 @@
       "season": "Septiembre – Junio",
       "isArgentinaCore": false,
       "sortOrder": 12,
-      "matchesCount": 24,
+      "matchesCount": 10,
       "notes": "Primera división profesional del rugby inglés.",
       "standings": [
         {
@@ -1107,7 +1107,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 20,
-      "matchesCount": 36,
+      "matchesCount": 24,
       "notes": "Máxima copa continental de clubes organizada por EPCR.",
       "standings": [
         {
@@ -1510,7 +1510,7 @@
       "season": "Diciembre – Mayo",
       "isArgentinaCore": false,
       "sortOrder": 21,
-      "matchesCount": 33,
+      "matchesCount": 18,
       "notes": "Segunda copa continental europea con participación de franquicias sudafricanas e invitadas.",
       "standings": [
         {
